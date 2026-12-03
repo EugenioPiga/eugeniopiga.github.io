@@ -57,24 +57,24 @@ entry('Shanghai Advanced Institute of Finance','Visiting Student · Shanghai, Ch
 story.append(PageBreak())
 section('Teaching')
 for title,info,date in [
-('LIIT 1AX - Analysis of Italian','UC San Diego · Italian language instruction · Chiara Carnelos','2026'),
+('ECON 210B - Macroeconomics','UC San Diego · Ph.D. TA · Giacomo Rondina','2026, 2027'),
+('ECON 110B - Short-Run Macroeconomics','UC San Diego · Undergraduate TA · Fabian Trottner (2025, 2026)','2025-2027'),
+('LIIT 1AX - Analysis of Italian','UC San Diego · Italian language instruction · Chiara Carnelos (2026)','2026, 2027'),
 ('ECON 112 - Macroeconomic Data Analysis','UC San Diego · Undergraduate TA · Giacomo Rondina','2026'),
 ('ECON 86 - 10×10 Career Lessons','UC San Diego · Undergraduate TA · Marc Muendler','2026'),
-('ECON 210B - Macroeconomics','UC San Diego · Ph.D. TA · Giacomo Rondina','2026'),
-('ECON 110B - Short-Run Macroeconomics','UC San Diego · Undergraduate TA · Fabian Trottner','2025, 2026'),
 ('Business and Society','INSEAD · Graduate TA · Philippe Aghion','2022-2023'),
 ('Prices and Markets','INSEAD · MBA TA · Timothy Van Zandt','2022-2023'),
 ('Theory of Finance','Bocconi University · Graduate TA · Carlo Favero and Claudio Tebaldi','2020-2021')]: entry(title,info,date)
 section('Presentations and conference participation')
-story.append(p('<b>Upcoming presentations:</b> CODE@MIT (November 2026); UC San Diego Macro and Labor workshops (October 2026).'))
-story.append(p('<b>2026:</b> <link href="https://atkinsonconference.github.io/#programme" color="#185c55">Atkinson Conference on Economic and Social Inequality</link>, Nuffield College, Oxford; <link href="https://www.chicagobooth.edu/research/center-for-applied-artificial-intelligence/opportunities/event---aiesc" color="#185c55">AI &amp; Economics Summer Conference</link>, University of Chicago; UC San Diego Macro Workshops.'))
+story.append(p('<b>Upcoming (January 2027):</b> <link href="https://www.nber.org/conferences/digital-economics-and-ai-tutorial-spring-2027" color="#185c55">NBER Digital Economics and AI Tutorial</link> and <link href="https://www.nber.org/conferences/digital-economics-and-ai-meeting-spring-2027" color="#185c55">Meeting</link>, Stanford University.'))
+story.append(p('<b>2026:</b> <link href="https://ide.mit.edu/events/2026-conference-on-digital-experimentation-mit-codemit/" color="#185c55">CODE@MIT</link> (November); UC San Diego Macro and Labor workshops (October); <link href="https://atkinsonconference.github.io/#programme" color="#185c55">Atkinson Conference on Economic and Social Inequality</link>, Nuffield College, Oxford; <link href="https://www.chicagobooth.edu/research/center-for-applied-artificial-intelligence/opportunities/event---aiesc" color="#185c55">AI &amp; Economics Summer Conference</link>, University of Chicago.'))
 story.append(p('<b>2025:</b> UC San Diego Macro Workshops.'))
 story.append(p('<b>2023:</b> NBER 38th Annual Conference on Macroeconomics; XVIII Seminario Internacional del Boletín Informativo Techint.'))
 section('Summer schools and workshops')
 story.append(p('<b>2026:</b> Economics of Ideas, Science, and Innovation PhD Course, Institute for Progress; Data-Intensive Research Conference Pre-Conference Workshop, IPUMS / University of Minnesota, Minneapolis, USA; JIE Summer School in International Economics, Bocconi University.','small'))
 story.append(p('<b>2025:</b> AI+Economics Summer Institute and Machine Learning in Economics Summer Conference, University of Chicago.','small'))
 section('Awards and honors')
-story.append(p('Regents Fellowship, UC San Diego (2024-2026); France Excellence Eiffel Scholarship, French Ministry of Foreign Affairs (2024); Distinction in Master’s Thesis, Bocconi (2022); PerTe Prestito con Lode Grant, Banca Intesa Sanpaolo (2018-2022); International Mobility Award, Bocconi (2021); Teaching Improvement Award, Bocconi (2021); Distinction in Bachelor’s Thesis, Bocconi (2020); National Registry of Excellence, Italian Ministry of Education (2017).'))
+story.append(p('Regents Fellowship, UC San Diego (2024-2027); France Excellence Eiffel Scholarship, French Ministry of Foreign Affairs (2024); Distinction in Master’s Thesis, Bocconi (2022); PerTe Prestito con Lode Grant, Banca Intesa Sanpaolo (2018-2022); International Mobility Award, Bocconi (2021); Teaching Improvement Award, Bocconi (2021); Distinction in Bachelor’s Thesis, Bocconi (2020); National Registry of Excellence, Italian Ministry of Education (2017).'))
 section('Other writings')
 story.append(p('Timothy Van Zandt, <i>Firms, Prices, and Markets</i>, MBA managerial economics textbook. Contributor to chapters on firm decision-making and market design.','small'))
 story.append(p('<i>Social Media, Sentiment, and Investments: NLP and Network Analysis of Twitter Data.</i> Shanghai Jiao Tong University Master’s Project, 2022.','small'))
@@ -87,7 +87,7 @@ def footer(c,doc):
     c.setStrokeColor(HexColor('#d7ddd9'));c.setLineWidth(.5);c.line(52,42,w-52,42)
     c.setFont('Body',7.3);c.setFillColor(MUTED)
     c.drawString(52,29,'Eugenio Piga · Curriculum Vitae')
-    c.drawCentredString(w/2,29,'Updated October 2026')
+    c.drawCentredString(w/2,29,'Updated December 2026')
     c.drawRightString(w-52,29,str(doc.page));c.restoreState()
 doc=SimpleDocTemplate(str(OUT),pagesize=(612,792),leftMargin=52,rightMargin=52,topMargin=36,bottomMargin=50,title='Eugenio Piga - Curriculum Vitae',author='Eugenio Piga')
 doc.build(story,onFirstPage=footer,onLaterPages=footer)
