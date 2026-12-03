@@ -59,14 +59,14 @@ section('Teaching')
 for title,info,date in [
 ('ECON 210B - Macroeconomics','UC San Diego · Ph.D. TA · Giacomo Rondina','2026, 2027'),
 ('ECON 110B - Short-Run Macroeconomics','UC San Diego · Undergraduate TA · Fabian Trottner (2025, 2026)','2025-2027'),
-('Italian language instruction','UC San Diego · LIIT 1AX - Analysis of Italian with Chiara Carnelos (2026)','2026, 2027'),
+('LIIT 1AX - Analysis of Italian','UC San Diego · Italian language instruction · Chiara Carnelos (2026)','2026, 2027'),
 ('ECON 112 - Macroeconomic Data Analysis','UC San Diego · Undergraduate TA · Giacomo Rondina','2026'),
 ('ECON 86 - 10×10 Career Lessons','UC San Diego · Undergraduate TA · Marc Muendler','2026'),
 ('Business and Society','INSEAD · Graduate TA · Philippe Aghion','2022-2023'),
 ('Prices and Markets','INSEAD · MBA TA · Timothy Van Zandt','2022-2023'),
 ('Theory of Finance','Bocconi University · Graduate TA · Carlo Favero and Claudio Tebaldi','2020-2021')]: entry(title,info,date)
 section('Presentations and conference participation')
-story.append(p('<b>Upcoming (2027):</b> <link href="https://www.nber.org/conferences/digital-economics-and-ai-tutorial-spring-2027" color="#185c55">NBER Digital Economics and AI Tutorial</link> (January 20-21) and <link href="https://www.nber.org/conferences/digital-economics-and-ai-meeting-spring-2027" color="#185c55">Meeting</link> (January 21-22), Stanford University.'))
+story.append(p('<b>Upcoming (January 2027):</b> <link href="https://www.nber.org/conferences/digital-economics-and-ai-tutorial-spring-2027" color="#185c55">NBER Digital Economics and AI Tutorial</link> and <link href="https://www.nber.org/conferences/digital-economics-and-ai-meeting-spring-2027" color="#185c55">Meeting</link>, Stanford University.'))
 story.append(p('<b>2026:</b> <link href="https://ide.mit.edu/events/2026-conference-on-digital-experimentation-mit-codemit/" color="#185c55">CODE@MIT</link> (November); UC San Diego Macro and Labor workshops (October); <link href="https://atkinsonconference.github.io/#programme" color="#185c55">Atkinson Conference on Economic and Social Inequality</link>, Nuffield College, Oxford; <link href="https://www.chicagobooth.edu/research/center-for-applied-artificial-intelligence/opportunities/event---aiesc" color="#185c55">AI &amp; Economics Summer Conference</link>, University of Chicago.'))
 story.append(p('<b>2025:</b> UC San Diego Macro Workshops.'))
 story.append(p('<b>2023:</b> NBER 38th Annual Conference on Macroeconomics; XVIII Seminario Internacional del Boletín Informativo Techint.'))
